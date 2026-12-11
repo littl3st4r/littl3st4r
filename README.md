@@ -26,7 +26,7 @@ struct MyProfile {
 
     static func my_portfolio() -> [String] {
         return [
-            "[https://littl3star.it](https://littl3star.it/)"
+            "[https://littl3star.it](https://littl3star.it)"
         ]
     }
 
