@@ -1,18 +1,34 @@
-# yo, i'm littl3st4r
+```swift
+import St4rHub
 
-## - About Me
-- Passionate developer
-- Community Manager
+struct MyProfile {
 
-## - My Tech Stack
-- Java
-- JavaScript
-- Python
-- HTML
-- CSS
-- Git
-- Spigot
-- Paper
+    static func who_am_i() -> String {
+        return "Hi there 👋, I'm littl3star"
+    }
 
-## - GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=littl3st4r&show_icons=true&theme=tokyonight)
+    static func what_i_do() -> [String] {
+        return [
+            "Website Development",
+            "Cool Projects"
+        ]
+    }
+
+    static func current_learn() -> [String] {
+        return [
+            "Java, C++, C#"
+        ]
+    }
+
+    static func my_open_source() -> String {
+        return "CometIsland"
+    }
+
+    static func my_portfolio() -> [String] {
+        return [
+            "[https://littl3star.it](https://littl3star.it/)"
+        ]
+    }
+
+}
+```
